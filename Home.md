@@ -1,1 +1,4 @@
-Welcome to the skynet wiki!
+## Topics in the SkyNet wiki
+
+* [Frequently Asked Questions](wiki/FAQ)
+
