@@ -17,6 +17,7 @@ and you can't subscribe to a message or message pattern.
 ## Comparing Skynet to other architectures
 1. How would you compare skynet to HAProxy?
    * HAProxy is not as configurable as skynet is - nor as monitorable - but you could do some of the same things.
+   * Skynet isn't intended to be a load balancer on its own.  Skynet has load balancing built into all of its service tiers.
 1. Why is HAProxy faster?
    * HAProxy loads configuration and runs. Skynet listens for configuration changes and adjusts to them as they come, so there are cycles burned on listening and adapting.
    * Skynet uses RPC to talk among layers. HAProxy is just an HTTP proxy that is smart enough to use some load balancing patterns.
