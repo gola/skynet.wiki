@@ -1,4 +1,21 @@
-## Topics in the SkyNet wiki
 
+### Overview
 * [Frequently Asked Questions](wiki/FAQ)
-* [For developers](wiki/Developers)
+* [For Developers](wiki/Developers)
+
+### Getting Started
+* [Setting up your development environment](wiki/Development-Environment-Setup)
+* [Running a simulated cluster using Vagrant](wiki/Vagrant-Example)
+* [Creating a simple service](wiki/Service-Tutorial)
+* [Creating a simple client](wiki/Client-Tutorial)
+* [Administering your cluster with sky](wiki/Sky)
+
+### Skynet Documentation
+* [Environment Variables](wiki/Environment-Variables)
+* [Clients](wiki/Clients)
+* [Services](wiki/Services)
+* [Daemon](wiki/Daemon)
+* [Dashboard](wiki/Dashboard)
+* [Sky](wiki/Sky)
+* [Query](wiki/Query)
+* [Instance Monitor & Instance Listener](wiki/Instance-Monitor-&-Instance-Listener)
