@@ -82,4 +82,6 @@ Completed in 2144 Milliseconds, 1907.182836 Requests/s
 Total Requests: 4089, Successful: 4089 (100%), Failed: 0 (0%)
 </pre>
 
-From here it's up to you, ssh in kill some services, kill -9 some services use the [Sky](wiki/Sky) command to deploy new instances and watch them start taking requests, unreqister/register services, stop them etc.
+From here it's up to you, ssh in kill some services or kill -9 some services and watch them restart and continue on as if nothing happened. Use the [Sky](wiki/Sky) command to deploy new instances and watch them start taking requests, unreqister/register services, stop them etc.
+
+Checkout the [Dashboard](wiki/Dashboard) at **http://192.168.126.1010** in your browser to watch it live update as all this is taking place
