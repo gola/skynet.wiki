@@ -20,6 +20,11 @@ go install github.com/4ad/doozer
 go install github.com/4ad/doozerd
 </pre>
 
+## Install MongoDB
+Although not currently a hard dependency, if you want logging to MongoDB functionality you will need to install it. [http://www.mongodb.org](http://www.mongodb.org)
+
+You'll want to create a capped collection for your log database.
+
 ## Installing Skynet & Dependencies
 ##### Download Skynet and it's dependencies
 <pre>
