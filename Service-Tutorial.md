@@ -81,7 +81,7 @@ That's all that needs to be done for setting up our service class. Now we just n
 <pre>
 func main(){
 	tutorial := &TutorialService{}
-	config, _ := skynet.GetServiceConfigFromFlags()
+	config, _ := skynet.GetServiceConfig()
 
   	config.Name = "TutorialService"
   	config.Version = "1"
@@ -108,7 +108,7 @@ tutorial := &TutorialService{}
 This is a helper method so that you don't need to create a config object yourself and set all the properties yourself, including bind ip's for RPC, Admin RPC, doozer flags etc. This will allow you to grab them from the [Environment Variables](wiki/Environment-Variables) or flags supplied on the command line when starting the service. All the available flags can be found on the [Services Documentation](wiki/Services) page
 
 <pre>
-config, _ := skynet.GetServiceConfigFromFlags()
+config, _ := skynet.GetServiceConfig()
 </pre>
 
 With these lines we are just hardcoding values so we override the values passed through the command line flags, and don't end up using the defaults if we don't supply them
@@ -174,7 +174,7 @@ func (f *TutorialService) AddOne(ri *skynet.RequestInfo, req *int, resp *int) (e
 
 func main(){
 	tutorial := &TutorialService{}
-	config, _ := skynet.GetServiceConfigFromFlags()
+	config, _ := skynet.GetServiceConfig()
 
   config.Name = "TutorialService"
   config.Version = "1"
