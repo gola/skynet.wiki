@@ -12,7 +12,7 @@ In order to help simulate a real world environment, we've setup [Vagrant](http:/
 
 ##### Setup Vagrant Box
 <pre>
-vagrant box add base http://files.vagrantup.com/lucid64.box
+vagrant box add lucid64 http://files.vagrantup.com/lucid64.box
 vagrant init
 </pre>
 
