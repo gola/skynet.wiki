@@ -26,6 +26,7 @@ go install github.com/4ad/doozerd
 go get github.com/kballard/go-shellquote
 go get github.com/sbinet/liner
 go get github.com/bketelsen/skynet
+go get labix.org/v2/mgo/bson
 </pre>
 
 ##### Optionally install Skynet binaries to your GOPATH
