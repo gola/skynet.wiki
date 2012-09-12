@@ -32,7 +32,7 @@ go get github.com/bketelsen/skynet
 This will allow you to just run the commands without having to specify their paths
 
 <pre>
-go install github.com/bketelsen/skynet/sky
-go install github.com/bketelsen/skynet/skydaemon
-go install github.com/bketelsen/skynet/dashboard
+go install github.com/bketelsen/skynet/cmd/sky
+go install github.com/bketelsen/skynet/cmd/skydaemon
+go install github.com/bketelsen/skynet/cmd/dashboard
 </pre>
