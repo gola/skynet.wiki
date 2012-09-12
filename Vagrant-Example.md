@@ -58,6 +58,16 @@ You can log on to each of these boxes to inspect their logs or debug by using va
 vagrant ssh skynet1
 </pre>
 
+##### Starting from scratch
+If you ever feel like you have completely hosed up one of your nodes/hosts you can do a clean setup by issuing the following commands
+
+<pre>
+vagrant destroy skynet1
+vagrant up skynet1
+</pre>
+
+As before the initial up will take a while, everything needs to download and rebuild (not the virtualbox though). If you don't supply a node name than it will destroy all of them which is probably not what you want.
+
 ##### Developing
 Inside the top of examples/Vagrantfile you can set the branch you wish to be deployed and a boolean flag for whether to force vagrant to update your skynet repo and rebuild the services in case you want to deploy your current branch
 
