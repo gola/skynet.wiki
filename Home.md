@@ -1,6 +1,7 @@
 ### Overview
 * [Frequently Asked Questions](wiki/FAQ)
 * [For Developers](wiki/Developers)
+* [Terminology](wiki/Terminology)
 
 ### Getting Started
 * [Setting up your development environment](wiki/Development-Environment-Setup)
