@@ -43,6 +43,18 @@ func (s *MyService) Stopped(service *service.Service) {
 </pre>
 
 ##### Our Logic
+First we want to create 2 data types to represent our request and response. These can be any type of interface that can be marshalled to BSON. We could also just use a map etc. Anything that is not a standard type (int, string, etc.)
+
+<pre>
+type TutorialRequest struct {
+  Value int
+}
+
+type TutorialResponse struct {
+  Value int
+}
+</pre>
+
 Next we want to define the methods we want to be made available to the cluster. In order for a method to be exposed via RPC to Skynet it must implement this interface
 
 <pre>
@@ -52,23 +64,22 @@ func Foo(ri *skynet.RequestInfo, req interface{}, resp interface{}) error {
 * The method must be exported
 * It must have 3 parameters
 	* a pointer to skynet.RequestInfo which will hold the unique UUID for this request, it's passed to each machine that touches a request.
-	* this is a pointer to a data type, or struct of your own that will be the request sent from the client
-	* this is a pointer to a data type, or struct of your own that will be the response to send back to the client
-* It must have a singal return value of the type *error* for failures when a response cannot be sent
+	* a map/array or struct of your own that will be the request sent from the client. This can be a pointer
+	* this must be a pointer to a map/array, or struct of your own that will be the response to send back to the client
+* It must have a single return value of the type *error* for failures when a response cannot be sent
 
 **Valid**
 <pre>
-func Foo(ri *skynet.RequestInfo, req *MyRequest, resp *MyResponse) error {
-func Foo(ri *skynet.RequestInfo, req *int, resp *int) error {
-func Foo(ri *skynet.RequestInfo, req *string, resp *string) error {
+func (s *MyService) Foo(ri *skynet.RequestInfo, req *MyRequest, resp *MyResponse) error {
+func (s *MyService) Foo(ri *skynet.RequestInfo, req MyRequest, resp *MyResponse) error {
+func (s *MyService) Foo(ri *skynet.RequestInfo, in map[string]interface{}, out map[string]interface{}) (err error) {
 </pre>
 
 Our method will be simple and will just add 1 to the provided integer and return it to the client
 
 <pre>
-func (f *TutorialService) AddOne(ri *skynet.RequestInfo, req *int, resp *int) (err error) {
-  val := *req + 1
-  resp = &val
+func (f *TutorialService) AddOne(ri *skynet.RequestInfo, req *TutorialRequest, resp *TutorialResponse) (err error) {
+  resp.Value = req.Value + 1
 
   return nil
 }
@@ -165,9 +176,16 @@ func (s *TutorialService) Started(service *service.Service)      {}
 func (s *TutorialService) Stopped(service *service.Service) {
 }
 
-func (f *TutorialService) AddOne(ri *skynet.RequestInfo, req *int, resp *int) (err error) {
-  val := *req + 1
-  resp = &val
+type TutorialRequest struct {
+  Value int
+}
+
+type TutorialResponse struct {
+  Value int
+}
+
+func (f *TutorialService) AddOne(ri *skynet.RequestInfo, req *TutorialRequest, resp *TutorialResponse) (err error) {
+  resp.Value = req.Value + 1
 
   return nil
 }
@@ -189,7 +207,6 @@ func main(){
 	waiter := service.Start(true)
 	waiter.Wait()
 }
-
 </pre>
 
 ## Starting your service
