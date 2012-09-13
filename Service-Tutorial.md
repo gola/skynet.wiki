@@ -1,4 +1,4 @@
-We are going to walk through creating a basic service and what each thing means, this will just brush the surface of how services work. For more detailed information on services please refer to the [Services Documentation](wiki/Services) page
+We are going to walk through creating a basic service and what each thing means, this will just brush the surface of how services work. For more detailed information on services please refer to the [Services Documentation](Services) page
 
 As a first step you may want to check out the *examples/service* directory. We have also included the completed service in the *examples/tutorials/service* directory for your reference
 
@@ -116,7 +116,7 @@ Create an instance of our class
 tutorial := &TutorialService{}
 </pre>
 
-This is a helper method so that you don't need to create a config object yourself and set all the properties yourself, including bind ip's for RPC, Admin RPC, doozer flags etc. This will allow you to grab them from the [Environment Variables](wiki/Environment-Variables) or flags supplied on the command line when starting the service. All the available flags can be found on the [Services Documentation](wiki/Services) page
+This is a helper method so that you don't need to create a config object yourself and set all the properties yourself, including bind ip's for RPC, Admin RPC, doozer flags etc. This will allow you to grab them from the [Environment Variables](Environment-Variables) or flags supplied on the command line when starting the service. All the available flags can be found on the [Services Documentation](Services) page
 
 <pre>
 config, _ := skynet.GetServiceConfig()
@@ -210,7 +210,7 @@ func main(){
 </pre>
 
 ## Starting your service
-Assuming you have doozer running and you have either set your *SKYNET_DZHOST* [Environment Variable](wiki/Environment-Variables) or you pass in the *--doozer* flag from the [Service Documentation](wiki/Service). If neither is supplied it will look for doozer running on it's default port at *127.0.0.1*
+Assuming you have doozer running and you have either set your *SKYNET_DZHOST* [Environment Variable](Environment-Variables) or you pass in the *--doozer* flag from the [Service Documentation](Service). If neither is supplied it will look for doozer running on it's default port at *127.0.0.1*
 
 You can just do the following
 
@@ -227,4 +227,4 @@ skynet: 2012/09/12 14:24:48 Discovered new doozer WE7CFFRW4CGMYL5O at 192.168.12
 </pre>
 
 ## Moving On
-Next you'll want to create a client to interact with your service. Checkout the [Creating a simple client](wiki/Client-Tutorial) tutorial
+Next you'll want to create a client to interact with your service. Checkout the [Creating a simple client](Client-Tutorial) tutorial
