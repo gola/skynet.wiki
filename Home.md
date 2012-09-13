@@ -1,4 +1,3 @@
-
 ### Overview
 * [Frequently Asked Questions](wiki/FAQ)
 * [For Developers](wiki/Developers)
@@ -9,6 +8,7 @@
 * [Creating a simple service](wiki/Service-Tutorial)
 * [Creating a simple client](wiki/Client-Tutorial)
 * [Administering your cluster with sky](wiki/Sky)
+* [Setting up a Doozer cluster](wiki/Setting-up-a-Doozer-cluster)
 
 ### Skynet Documentation
 * [Environment Variables](wiki/Environment-Variables)
