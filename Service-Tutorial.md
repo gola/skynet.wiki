@@ -16,7 +16,7 @@ import (
 
 ## Creating your service
 ##### Setup
-All services must implement the service.Service interface
+All services must implement the service.ServiceDelegate interface
 
 <pre>
 type ServiceDelegate interface {
