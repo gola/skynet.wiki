@@ -71,7 +71,7 @@ As before the initial up will take a while, everything needs to download and reb
 ##### Developing
 Inside the top of examples/Vagrantfile you can set the branch you wish to be deployed and a boolean flag for whether to force vagrant to update your skynet repo and rebuild the services in case you want to deploy your current branch
 
-You can also set your [Environment Variables](wiki/Environment-Variables) so that locally started services/daemons/dashboards/clients connect to your vagrant setup, so that you can utilize the doozer and mongo installs on your vagrant host. The ip addresses are 192.168.126.10\<instance\> (example: 192.168.126.101 is skynet1 the master node with mongodb and doozer installed on it)
+You can also set your [Environment Variables](Environment-Variables) so that locally started services/daemons/dashboards/clients connect to your vagrant setup, so that you can utilize the doozer and mongo installs on your vagrant host. The ip addresses are 192.168.126.10\<instance\> (example: 192.168.126.101 is skynet1 the master node with mongodb and doozer installed on it)
 
 ##### Playing around with examples
 In the examples directory you can find examples/service an example service which just upcases the string it's sent, and examples/testing/fibonacci/fibservice an example service that calls other instances of itself to return the number at the specified index in the fibonacci series.
@@ -92,6 +92,6 @@ Completed in 2144 Milliseconds, 1907.182836 Requests/s
 Total Requests: 4089, Successful: 4089 (100%), Failed: 0 (0%)
 </pre>
 
-From here it's up to you, ssh in kill some services or kill -9 some services and watch them restart and continue on as if nothing happened. Use the [Sky](wiki/Sky) command to deploy new instances and watch them start taking requests, unreqister/register services, stop them etc.
+From here it's up to you, ssh in kill some services or kill -9 some services and watch them restart and continue on as if nothing happened. Use the [Sky](Sky) command to deploy new instances and watch them start taking requests, unreqister/register services, stop them etc.
 
-Checkout the [Dashboard](wiki/Dashboard) at **http://192.168.126.101** in your browser to watch it live update as all this is taking place
+Checkout the [Dashboard](Dashboard) at **http://192.168.126.101** in your browser to watch it live update as all this is taking place
