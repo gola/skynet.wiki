@@ -191,21 +191,21 @@ func (f *TutorialService) AddOne(ri *skynet.RequestInfo, req *TutorialRequest, r
 }
 
 func main(){
-	tutorial := &TutorialService{}
-	config, _ := skynet.GetServiceConfig()
+  tutorial := &TutorialService{}
+  config, _ := skynet.GetServiceConfig()
 
   config.Name = "TutorialService"
   config.Version = "1"
   config.Region = "Development"
 
-	service := service.CreateService(tutorial, config)
+  service := service.CreateService(tutorial, config)
 
-	defer func() {
-		service.Shutdown()
-	}()
+  defer func() {
+    service.Shutdown()
+  }()
 
-	waiter := service.Start(true)
-	waiter.Wait()
+  waiter := service.Start(true)
+  waiter.Wait()
 }
 </pre>
 
