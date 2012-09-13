@@ -1,8 +1,7 @@
 
-
 The "sky" command is a management gateway into the skynet cluster. It will allow you to probe the network and look for services/versions, hosts, regions etc in your cluster, as well as run administration commands to operate on instances that match the criteria.
 
-## Sky
+### Command line
 The sky command is targeted towards the system administrator who needs to write shell scripts to interact with the cluster. The premise is that it will except any of the listed commands and will default to the whole cluster, and you can supply flags to filter down your command to target a subset of the cluster. Each command lists the command line flags it accepts.
 
 #### Usage
@@ -93,7 +92,7 @@ sky --service=MyService --version=1 --region=Tampa unregister
 sky --region=Tampa deploy github.com/bketelsen/skynet/examples/service
 </pre>
 
-## Interactive Shell
+### Interactive Shell
 Another option is to use the interactive shell "<b>sky cli</b>". Which will open a shell you can interact with. With history, and tab completion of commands, as well as hosts, regions, services, and versions already known to the skynet cluster.
 
 The sky command allows you to set filters, which will apply to any future commands you run, until the filter is changed or reset. If you ever feel like you're not getting the correct results back, check your filters.
