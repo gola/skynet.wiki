@@ -6,7 +6,7 @@ You will want to ensure that you first install Git and Mercurial, then:
 * Ensure that $GOROOT/bin and $GOPATH/bin are in your PATH
 
 ## Installing Doozer
-#####Download doozer, doozerd, and it's dependencies
+#####Download doozer, doozerd, and its dependencies
 <pre>
 go get code.google.com/p/goprotobuf/proto
 go get github.com/kr/pretty
@@ -26,7 +26,7 @@ Although not currently a hard dependency, if you want logging to MongoDB functio
 You'll want to create a capped collection for your log database.
 
 ## Installing Skynet & Dependencies
-##### Download Skynet and it's dependencies
+##### Download Skynet and its dependencies
 <pre>
 go get github.com/kballard/go-shellquote
 go get github.com/sbinet/liner
