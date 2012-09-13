@@ -1,4 +1,4 @@
-We are going to walk through creating a basic client to communicate with the [TutorialService](Service-Tutorial) that we created in the previous tutorial. For more detailed information on clients please refer to the [Clients Documentation](Client) page
+We are going to walk through creating a basic client to communicate with the [TutorialService](Service-Tutorial) that we created in the previous tutorial. For more detailed information on clients please refer to the [Clients Documentation](Clients) page
 
 As a first step you may want to check out the *examples/client* directory. We have also included the completed client in the *examples/tutorials/client* directory for your reference
 
@@ -54,7 +54,7 @@ func main(){
 }
 </pre>
 
-Here we initialize a new Client Config, using our handy dandy skynet.GetClientConfig() which will parse options from the command line or [Environment Variables](Environment-Variables) for where to find doozer etc. For a full list of command line options view the [Client Documentation](Client) page. You can initialize this yourself and supply all the options manually.
+Here we initialize a new Client Config, using our handy dandy skynet.GetClientConfig() which will parse options from the command line or [Environment Variables](Environment-Variables) for where to find doozer etc. For a full list of command line options view the [Client Documentation](Clients) page. You can initialize this yourself and supply all the options manually.
 
 <pre>
 config, _ := skynet.GetClientConfig()
@@ -152,7 +152,7 @@ func main(){
 </pre>
 
 ## Running your client
-Assuming you have doozer running and you have either set your *SKYNET_DZHOST* [Environment Variable](Environment-Variables) or you pass in the *--doozer* flag from the [Client Documentation](Client). If neither is supplied it will look for doozer running on it's default port at *127.0.0.1*
+Assuming you have doozer running and you have either set your *SKYNET_DZHOST* [Environment Variable](Environment-Variables) or you pass in the *--doozer* flag from the [Client Documentation](Clients). If neither is supplied it will look for doozer running on it's default port at *127.0.0.1*
 
 You also need to have started your [Tutorial Service](Service-Tutorial)
 
