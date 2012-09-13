@@ -65,7 +65,7 @@ func Foo(ri *skynet.RequestInfo, req interface{}, resp interface{}) error {
 * It must have 3 parameters
 	* a pointer to skynet.RequestInfo which will hold the unique UUID for this request, it's passed to each machine that touches a request.
 	* a map/array or struct of your own that will be the request sent from the client. This can be a pointer
-	* this must be a pointer to a map/array, or struct of your own that will be the response to send back to the client
+	* a map/array, or a pointer to struct of your own that will be the response to send back to the client
 * It must have a single return value of the type *error* for failures when a response cannot be sent
 
 **Valid**
