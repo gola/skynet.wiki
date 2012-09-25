@@ -1,9 +1,8 @@
-
 Here is a list of environmental variables that are inspected by Skynet.
 
 ##Doozer
 ####SKYNET\_DZHOST
-Where skylib will look for a doozer instance. This list is colon-separated; multiple doozerd instance can be specified.
+Where skylib will look for a doozer instance. This list is colon-separated; multiple doozerd instances can be specified.
 ######Example
 <pre>
 SKYNET_DZHOST=localhost:8046
