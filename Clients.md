@@ -1,4 +1,4 @@
-To use the Go client in your own program to call Skynet services, see [Creating a simple client](wiki/Client-Tutorial)
+To use the Go client in your own program to call Skynet services, see [Creating a simple client](Client-Tutorial)
 
 Clients in other languages are also available:
 * [Ruby Skynet Client](http://github.com/ClarityServices/ruby_skynet)
