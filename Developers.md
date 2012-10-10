@@ -7,3 +7,5 @@ We strongly encourage contributing. If you would like to contribute please fork 
 * Paul Bellamy
 * Erik St. Martin alakriti@gmail.com
 * John Asmuth jasmuth@gmail.com
+* Xing Xing mikespook@gmail.com
+* Reid Morrison reidmo@gmail.com
