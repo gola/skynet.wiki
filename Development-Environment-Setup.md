@@ -10,8 +10,8 @@ You will want to ensure that you first install Git and Mercurial, then:
 <pre>
 go get code.google.com/p/goprotobuf/proto
 go get github.com/kr/pretty
-go get github.com/4ad/doozer
-go get github.com/4ad/doozerd
+go get github.com/skynetservices/doozer
+go get github.com/skynetservices/doozerd
 </pre>
 
 ## Install MongoDB
