@@ -24,6 +24,6 @@ You'll want to create a capped collection for your log database.
 <pre>
 go get github.com/kballard/go-shellquote
 go get github.com/sbinet/liner
-go get github.com/bketelsen/skynet
+go get github.com/skynetservices/skynet
 go get labix.org/v2/mgo/bson
 </pre>
