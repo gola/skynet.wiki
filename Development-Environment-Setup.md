@@ -22,8 +22,8 @@ You'll want to create a capped collection for your log database.
 ## Installing Skynet & Dependencies
 ##### Download Skynet and its dependencies
 <pre>
-go get github.com/kballard/go-shellquote
-go get github.com/sbinet/liner
+go get github.com/skynetservices/go-shellquote
+go get github.com/skynetservices/liner
 go get github.com/skynetservices/skynet
 go get labix.org/v2/mgo/bson
 </pre>
